@@ -1,0 +1,14 @@
+# Local .terraform folder
+.terraform/
+
+# Local state files (SENSIBLE: CONTIENEN CLAVES E IDS)
+*.tfstate
+*.tfstate.*
+
+# Variables de configuración (Donde pones tus secretos)
+*.tfvars
+*.tfvars.json
+
+# Archivos de log y temporales
+*.log
+.terraform.lock.hcl
